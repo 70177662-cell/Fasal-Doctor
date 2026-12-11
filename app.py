@@ -4,8 +4,11 @@ import tempfile
 import streamlit as st
 from PIL import Image
 from ultralytics import YOLO
-
-st.set_page_config(page_title="Fasal Doctor", page_icon="🌿", layout="wide")
+st.set_page_config(
+    page_title="Fasal Doctor - Plant Disease Detection",
+    page_icon="🌿",
+    layout="wide"
+)
 
 st.title("🌿 Fasal Doctor")
 st.subheader("Plant Disease Detection using YOLOv11")
